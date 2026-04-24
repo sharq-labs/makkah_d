@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="">
+    <link rel="stylesheet" href="./liberaries/bootstrap-5.3.0-alpha1-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./liberaries/fontawesome-free-6.2.1-web/css/all.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/navbar.css">
+    <link rel="stylesheet" href="./css/footer.css">
+    <link rel="stylesheet" href="./css/cursor.css">
+    <link rel="stylesheet" href="./css/secone-header.css">
+    <link rel="stylesheet" href="./css/pricing-desc.css">
+    <link rel="stylesheet" href="./css/e-commerce.css">
+    <link rel="icon" href="./pics/ava.png">
+    <title> المتاجر الالكترونية | مكه للتقنية - لخدمات تصميم وبرمجة المواقع وتطبيقات الهاتف</title>
+</head>
+
+<body>
+    <!-- navbar start -->
+    <div class="nav-bar custom" id="nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="right-side">
+                    <div class="logo-img">
+                        <a href="home.html" class="logo-link">
+                            <!-- <img src="./pics/" class="logo" alt=""> -->
+                            مكه للتقنية
+                        </a>
+                    </div>
+
+                    <div class="page-links">
+                        <ul>
+                            <li class="li-link">
+                                <a href="about.html" class="link">عن الشركة</a>
+                            </li>
+                            <li class="li-link">
+                                <a href="services.html" class="link">الخدمات</i></a>
+                            </li>
+                            <li class="li-link">
+                                <a class="link">اسعار الخدمات<i class="fa-solid fa-angle-down"></i></a>
+                                <ul class="down-list">
+                                    <img src="./pics/arrow.png" alt="">
+                                    <li class="down-li">
+                                        <a href="hosting.html" class="down-link">استضافة المواقع و خدمات البريد
+                                            الالكتروني</a>
+                                    </li>
+                                    <li class="down-li">
+                                        <a href="e-commerce.html" class="down-link">تصميم وبرمجة المتاجر الالتكرونية</a>
+                                    </li>
+                                    <li class="down-li">
+                                        <a href="portfolio.html" class="down-link">تصميم وبرمجة المواقع التعريفية</a>
+                                    </li>
+                                    <li class="down-li">
+                                        <a href="systems.html" class="down-link">انظمة متخصصة</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="li-link">
+                                <a href="our_projects.html" class="link">اعمالنا</a>
+                            </li>
+                            <!-- <li class="li-link">
+                                        <a href="#" class="link">المدونة</a>
+                                    </li> -->
+                            <li class="li-link">
+                                <a href="contact.html" class="link">تواصل معنا</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="left-side">
+                    <div class="nav-contact">
+                        <ul>
+                            <li>
+                                <a href="#" class="contact-link"><i class="fa-brands fa-whatsapp"></i></a>
+                            </li>
+                            <li>
+                                <a href="#" class="contact-link"><i class="fa-regular fa-envelope"></i></a>
+                            </li>
+                            <li>
+                                <a href="#" class="contact-link"><i class="fa-brands fa-facebook"></i></a>
+                            </li>
+                            <li>
+                                <a href="#" class="contact-link"><i class="fa-brands fa-instagram"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="side-icon">
+                        <div class="box" id="side-box" onclick="openSide()">
+                            <div class="all first-row">
+                                <i class="fa-solid fa-stop"></i>
+                                <i class="fa-solid fa-stop"></i>
+                                <i class="fa-solid fa-stop"></i>
+                            </div>
+                            <div class="all sec-row">
+                                <i class="fa-solid fa-stop"></i>
+                                <i class="fa-solid fa-stop"></i>
+                                <i class="fa-solid fa-stop"></i>
+                            </div>
+                            <div class="all last-row">
+                                <i class="fa-solid fa-stop"></i>
+                                <i class="fa-solid fa-stop"></i>
+                                <i class="fa-solid fa-stop"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="overlay" id="overlay">
+            <div class="side-nav" id="side">
+                <div class="side-content">
+                    <div class="close-btn">
+                        <img src="./pics/close.png" onclick="closeSide()" alt="" />
+                    </div>
+
+                    <div class="logo-img">
+                        <a href="home.html" class="logo-link">
+                            <!-- <img src="./pics/" class="logo" alt=""> -->
+                            مكه للتقنية
+                        </a>
+                    </div>
+
+                    <div class="side-social">
+                        <ul>
+                            <li>
+                                <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                            </li>
+                            <li>
+                                <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+                            </li>
+                            <li>
+                                <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="side-nav-links">
+                        <ul>
+                            <li class="side-li">
+                                <a href="about.html" class="side-link">عن الشركة</a>
+                            </li>
+                            <li class="side-li">
+                                <a href="services.html" class="side-link">الخدمات</a>
+                            </li>
+                            <li class="side-li">
+                                <div class="down-btn">
+                                    <!-- <a href="#" class="side-link">الخدمات</a> -->
+                                    <button id="btn-click-host" onclick="openSlide()"><span id="btn-click-host">اسعار
+                                            الخدمات</span> <i class="fa-solid fa-angle-down"
+                                            id="btn-click-host"></i></button>
+
+                                    <div class="slide-body" id="slide-body-host">
+                                        <div class="slide-body-info">
+                                            <ul class="down-list">
+                                                <li class="down-li">
+                                                    <a href="e-commerce.html" class="down-link">تصميم وبرمجة المتاجر
+                                                        الالتكرونية</a>
+                                                </li>
+                                                <li class="down-li">
+                                                    <a href="hosting.html" class="down-link">استضافة المواقع و خدمات
+                                                        البريد
+                                                        الالكتروني</a>
+                                                </li>
+                                                <li class="down-li">
+                                                    <a href="portfolio.html" class="down-link">تصميم وبرمجة المواقع
+                                                        التعريفية</a>
+                                                </li>
+                                                <li class="down-li">
+                                                    <a href="#" class="down-link">انظمة متخصصة</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="side-li">
+                                <a href="our_projects.html" class="side-link">اعمالنا</a>
+                            </li>
+                            <!-- <li class="side-li">
+                                        <a href="#" class="side-link">المدونة</a>
+                                    </li> -->
+                            <li class="side-li">
+                                <a href="contact.html" class="side-link">تواصل معنا</a>
+                            </li>
+
+
+
+                            <div class="contact-li">
+                                <li>
+                                    <a href="#" class="whatsapp btn"><i class="fa-brands fa-whatsapp"></i> تواصل معنا
+                                        عبر
+                                        الواتساب</a>
+                                </li>
+                                <li>
+                                    <a href="#" class="whatsapp btn"><i class="fa-regular fa-envelope"></i> تواصل مباشر
+                                        عبر
+                                        الايميل</a>
+                                </li>
+                            </div>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- navbar end -->
+
+    <!-- descriptiion section start  -->
+    <div class="description">
+        <div class="desc-cover">
+            <div class="container">
+                <div class="row">
+                    <div class="colom col-12 col-lg-6">
+                        <div class="details">
+                            <h2 class="title">
+                                <img src="./pics/award.png" alt="">
+                                تصميم وبرمجة المتاجر الالكترونية
+                            </h2>
+
+                            <p class="title-desc">
+                                <img src="./pics/file.png" alt="">
+                                يتضمن قسم تصميم تطبيقات الجوال في شركة مكه قسمين وهما :
+                            </p>
+
+
+                            <ul class="desc-list">
+                                <li><i class="bi bi-1-square-fill"></i> مخصص لـ تصميم تطبيقات الاندرويد android
+                                    applications
+                                    ويتم برمجة التطبيقات هذه لتُلائم نظام التشغيل أندرويد يتم رفع هذه التطبيقات على متجر
+                                    قوقل google play store حيث تكون مُتاحة للتحميل من قبل
+                                    جميع العملاء والمُستخدمين في أنحاء العالم.
+                                </li>
+
+                                <li><i class="bi bi-2-square-fill"></i> هو القسم المخصص لـ تصميم تطبيقات الايفون وهي تلك
+                                    التي يتم برمجتها لتكون ملائمة لنظام التشغيل IOS التابع لشركة ابل Apple.
+                                </li>
+
+                                <li><i class="bi bi-3-square-fill"></i> مخصص لـ تصميم تطبيقات الاندرويد android
+                                    applications
+                                    ويتم برمجة التطبيقات هذه لتُلائم نظام التشغيل أندرويد يتم رفع هذه التطبيقات على متجر
+                                    قوقل google play store حيث تكون مُتاحة للتحميل من قبل
+                                    جميع العملاء والمُستخدمين في أنحاء العالم.
+                                </li>
+                            </ul>
+
+
+                            <p class="title-desc">
+                                <img src="./pics/file.png" alt="">
+                                ويتم بذلك رفع هذه التطبيقات على متجر اب ستور App Store وبالتالي يكون من المُتاح لجميع
+                                مستخدمي هواتف الأيفون بأنواعها تحميل هذه التطبيقات.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6">
+                        <div class="desc-img">
+                            <img src="./pics/ecomm.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- descriptiion section end  -->
+
+
+
+
+    <!-- pricing list section start -->
+    <div class="pricing-list">
+        <div class="container">
+            <div class="roof">
+                <div class="pricing-head">
+                    <h2>قائمة الاسعار</h2>
+                    <span>اختر الخطة المناسبة لك</span>
+                    <label></label>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="colom col-11 col-sm-12 col-md-8 col-lg-4 col-xxl-3">
+                    <div class="price-card">
+                        <div class="card-head">
+                            <div class="title">
+                                <img src="./pics/globe.png" alt="">
+                                <h3>متقدم</h3>
+                            </div>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+
+                        <div class="sell">
+                            <h2 class="price">
+                                65<span>.76</span><i class="bi bi-currency-dollar"></i>
+                            </h2>
+                            <span class="month">month /</span>
+                        </div>
+
+
+                        <div class="card-down">
+                            <ul class="card-list">
+                                <li>
+                                    <span>10GB</span>
+                                    <h5>Space <i class="bi bi-database-fill"></i></h5>
+                                </li>
+                                <li>
+                                    <span>10</span>
+                                    <h5>FTP User <i class="fa-solid fa-timeline"></i></h5>
+                                </li>
+                                <li>
+                                    <span>10</span>
+                                    <h5>Databases <i class="bi bi-database-fill-check"></i></h5>
+                                </li>
+                                <li>
+                                    <span>2</span>
+                                    <h5>Adons Domain <i class="bi bi-hdd-network-fill"></i></h5>
+                                </li>
+                                <li>
+                                    <span>Yes</span>
+                                    <h5>24/7 Support <i class="fa-solid fa-headset"></i></h5>
+                                </li>
+                                <li>
+                                    <span>10GB</span>
+                                    <h5>Custom Email <i class="bi bi-envelope-fill"></i></h5>
+                                </li>
+                            </ul>
+
+                            <div class="order">
+                                <a href="#">اطلب الان</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="active colom col-11 col-sm-12 col-md-6 col-lg-4 col-xxl-3">
+                    <div class="price-card">
+                        <div class="card-head">
+                            <div class="title">
+                                <img src="./pics/speed.png" alt="">
+                                <h3>متوسط</h3>
+                            </div>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+
+                        <div class="sell">
+                            <h2 class="price">
+                                65<span>.76</span><i class="bi bi-currency-dollar"></i>
+                            </h2>
+                            <span class="month">month /</span>
+                        </div>
+
+
+                        <div class="card-down">
+                            <ul class="card-list">
+                                <li>
+                                    <span>10GB</span>
+                                    <h5>Space <i class="bi bi-database-fill"></i></h5>
+                                </li>
+                                <li>
+                                    <span>10</span>
+                                    <h5>FTP User <i class="fa-solid fa-timeline"></i></h5>
+                                </li>
+                                <li>
+                                    <span>10</span>
+                                    <h5>Databases <i class="bi bi-database-fill-check"></i></h5>
+                                </li>
+                                <li>
+                                    <span>2</span>
+                                    <h5>Adons Domain <i class="bi bi-hdd-network-fill"></i></h5>
+                                </li>
+                                <li>
+                                    <span>Yes</span>
+                                    <h5>24/7 Support <i class="fa-solid fa-headset"></i></h5>
+                                </li>
+                                <li>
+                                    <span>10GB</span>
+                                    <h5>Custom Email <i class="bi bi-envelope-fill"></i></h5>
+                                </li>
+                            </ul>
+
+                            <div class="order">
+                                <a href="#">اطلب الان</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="colom col-11 col-sm-12 col-md-6 col-lg-4 col-xxl-3">
+                    <div class="price-card">
+                        <div class="card-head">
+                            <div class="title">
+                                <img src="./pics/sun.png" alt="">
+                                <h3>اساسي</h3>
+                            </div>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                        </div>
+
+                        <div class="sell">
+                            <h2 class="price">
+                                65<span>.76</span><i class="bi bi-currency-dollar"></i>
+                            </h2>
+                            <span class="month">month /</span>
+                        </div>
+
+
+                        <div class="card-down">
+                            <ul class="card-list">
+                                <li>
+                                    <span>10GB</span>
+                                    <h5>Space <i class="bi bi-database-fill"></i></h5>
+                                </li>
+                                <li>
+                                    <span>10</span>
+                                    <h5>FTP User <i class="fa-solid fa-timeline"></i></h5>
+                                </li>
+                                <li>
+                                    <span>10</span>
+                                    <h5>Databases <i class="bi bi-database-fill-check"></i></h5>
+                                </li>
+                                <li>
+                                    <span>2</span>
+                                    <h5>Adons Domain <i class="bi bi-hdd-network-fill"></i></h5>
+                                </li>
+                                <li>
+                                    <span>Yes</span>
+                                    <h5>24/7 Support <i class="fa-solid fa-headset"></i></h5>
+                                </li>
+                                <li>
+                                    <span>10GB</span>
+                                    <h5>Custom Email <i class="bi bi-envelope-fill"></i></h5>
+                                </li>
+                            </ul>
+
+                            <div class="order">
+                                <a href="#">اطلب الان</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- pricing list section end -->
+
+
+
+
+    <!-- footer start -->
+    <footer class="my-footer">
+        <!-- <img class="background" src="./pics/web-back10.jpg" alt=""> -->
+        <div class="footer-cover">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-6">
+                        <div class="footer-content">
+                            <h1>نحن نحب أن نسمع منك <img src="./pics/happiness.png" alt=""></h1>
+
+                            <div class="sec-row row">
+                                <div class="f-col col-12 col-sm-6">
+                                    <div class="right-col">
+                                        <h3>نتشرف بزيارتكم</h3>
+                                        <a href="#">السويدي الغربي، الرياض- الدور الأول - مكتب 2 - عمارة صيدلية
+                                            الدواء</a>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <div class="left-col">
+                                        <h3>تواصل معنا</h3>
+                                        <ul class="footer-contact-ul">
+                                            <li>
+                                                <a href="#" class="footer-ul-link"><i class="fa-brands fa-whatsapp"></i>
+                                                    78668349833423+</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="footer-ul-link"><i class="fa-brands fa-whatsapp"></i>
+                                                    201085445875+</a>
+                                            </li>
+                                            <li>
+                                                <a href="#" class="footer-ul-link"><i
+                                                        class="fa-brands fa-instagram"></i>
+                                                    our@makkahtec.com</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="footer-content-2">
+                            <h3 class="head-1">روابط سريعة</h3>
+
+                            <ul class="speed-ul">
+                                <li>
+                                    <a href="#">تصميم المواقع الالكترونية</a>
+                                </li>
+                                <li>
+                                    <a href="#">تصميم وبرمجة تطبيقات الجوال</a>
+                                </li>
+                                <li>
+                                    <a href="#">تصميم المتاجر الالكترونية</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="footer-content-2">
+                            <h3 class="head-2">تابعنا علي شبكات التواصل</h3>
+                            <ul class="social-ul">
+                                <li>
+                                    <a href="#"><img src="./pics/instagram.png" alt=""></a>
+                                </li>
+                                <li>
+                                    <a href="#"><img src="./pics/twitter.png" alt=""></a>
+                                </li>
+                                <li>
+                                    <a href="#"><img src="./pics/facebook.png" alt=""></a>
+                                </li>
+                                <li>
+                                    <a href="#"><img src="./pics/whatsapp.png" alt=""></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <section class="bottom-sec">
+        <div class="container">
+            <div class="low">
+                <button onclick="scrollUp()"><i class="fa-solid fa-arrow-up"></i></button>
+                <p>©2022, مكه للتقنية لتصميم وبرمجة المواقع وتطبيقات الجوال جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </section>
+    <!-- footer end -->
+
+
+
+
+    <!-- custom cursor -->
+    <div class="cursor"></div>
+    <div class="cursor2"></div>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.3.min.js"
+        integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js"
+        integrity="sha512-nKZDK+ztK6Ug+2B6DZx+QtgeyAmo9YThZob8O3xgjqhw2IVQdAITFasl/jqbyDwclMkLXFOZRiytnUrXk/PM6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./js/cursor.js"></script>
+    <script src="./js/nav.js"></script>
+    <script src="./js/home.js"></script>
+    <script src="./js/scrollToUp.js"></script>
+
+</body>
+
+</html>
